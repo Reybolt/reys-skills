@@ -18,6 +18,7 @@ do without bloating every conversation.
 | [brag-doc](skills/brag-doc/) | Compiling a weekly brag doc / impact log from a "completed items" Slack feed into a private Confluence page — on Fridays, or before a 1:1, review, or perf check-in. Reframes each completed item as an outcome grouped by goal, and sanitizes confidential people matters. |
 | [kudos](skills/kudos/) | Writing an Engineering Kudos nomination or monthly peer/team recognition — recognising a person or team for a recent win with a short, specific, outcome-led paragraph grounded in verifiable evidence, not vague praise. |
 | [unslop](skills/unslop/) | Editing any writing to cut AI tells — AI vocabulary, em dash overuse, "not just X but Y", inline-header lists, filler, passive voice. Manually invoked. Credit: [backnotprop/pstack](https://github.com/backnotprop/pstack/blob/main/skills/unslop/SKILL.md). |
+| [github-status](skills/github-status/) | Setting your GitHub profile status to busy, optionally for a time frame ("for 2 hours", "until 3pm"), or clearing or showing it. One bundled script does the work, so a run costs few tokens. Needs the `gh` CLI with the `user` scope. |
 
 ## Install
 
