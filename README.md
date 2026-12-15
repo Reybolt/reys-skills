@@ -20,6 +20,7 @@ do without bloating every conversation.
 | [unslop](skills/unslop/) | Editing any writing to cut AI tells — AI vocabulary, em dash overuse, "not just X but Y", inline-header lists, filler, passive voice. Manually invoked. Credit: [backnotprop/pstack](https://github.com/backnotprop/pstack/blob/main/skills/unslop/SKILL.md). |
 | [github-status](skills/github-status/) | Setting your GitHub profile status to busy, optionally for a time frame ("for 2 hours", "until 3pm"), or clearing or showing it. One bundled script does the work, so a run costs few tokens. Needs the `gh` CLI with the `user` scope. |
 | [incremental-commits](skills/incremental-commits/) | Writing code that will be committed, or splitting finished work into commits. Produces a stack of commits that each ship one reviewable increment, neither tiny nor huge. Adapted from a Mitchell Hashimoto prompt. |
+| [simplification-pass](skills/simplification-pass/) | Code has just been written and is about to be reported done. Reads the diff for overdefensive checks, overgeneralised functions, one-use helpers and low-value tests, and removes them. Reports "none found" when there are none. Adapted from a Mitchell Hashimoto prompt. |
 
 ## Install
 
